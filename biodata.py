@@ -1,0 +1,6 @@
+nama=input("nama kamu")
+umur=input("umur kamu")
+kota=input("kota kamu")
+print("Halo,", nama)
+print("Umur:", umur, "tahun")
+print("Dari:", kota)
